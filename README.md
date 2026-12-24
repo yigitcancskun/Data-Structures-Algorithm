@@ -9,7 +9,7 @@
 
 Aynı üç sayıyı, 2, 1 ve 3'ü, bu sırayla dört yapıya veriyoruz; her biri onları kendi kuralına göre diziyor. Sayılar temsilîdir: `BST.py` bunları kullanıyor, diğer yapılara da karşılaştırabilmek için aynılarını verdik.
 
-The same three numbers, 2, 1 and 3, go into four structures in that order, and each one arranges them by its own rule.
+The same three numbers, 2, 1 and 3, go into four structures in that order, and each one arranges them by its own rule. The numbers come from `BST.py`; the other structures get the same ones for comparison.
 
 Bu repo https://www.udemy.com/course/data-structures-algorithms-python/learn/lecture/26926214#overview kursundaki alıştırmaları ve ders içeriğini içermektedir.
 ayrıca bir istatistik öğrencisi olduğumdan dolayı veri yapıları ve algoritmalar dersini alma şansım yok. ben de kendimi bu kısımda geliştiriyorum.
