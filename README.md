@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 </p>
 
-<!-- sahne: giris -->
+<p align="center"><img src="assets/readme/giris.gif" width="840" alt="Gün ağarırken bir limanda 2, 1 ve 3 numaralı sandıklar sırayla dört yapıya giriyor. Stack onları üst üste diziyor, 3 en üstte kalıyor. Queue ve LinkedList 2, 1, 3 sırasıyla yan yana tutuyor. BinarySearchTree 2'yi köke, 1'i sola, 3'ü sağa koyuyor."></p>
 
 Aynı üç sayıyı, 2, 1 ve 3'ü, bu sırayla dört yapıya veriyoruz; her biri onları kendi kuralına göre diziyor. Sayılar temsilîdir: `BST.py` bunları kullanıyor, diğer yapılara da karşılaştırabilmek için aynılarını verdik.
 
@@ -18,7 +18,7 @@ This repo contains above link's exercises and curriculum. Moreover i am a statis
 
 ## Stack, Queue, LinkedList
 
-<!-- sahne: uclar -->
+<p align="center"><img src="assets/readme/uclar.gif" width="840" alt="Aynı dolu yapılardan birer sayı çıkıyor. Stack'te pop() en üstteki 3'ü kaldırıyor. Queue'da dequeue() baştaki 2'yi siliyor ve 2 kayboluyor. LinkedList'te pop() baştan sona yürüyüp sondaki 3'ü koparıyor."></p>
 
 Fark, bir sayı geri alınırken ortaya çıkıyor. `Stack.pop()` en üstteki 3'ü verir, `Queue.dequeue()` baştaki 2'yi siler (bu koddaki hâli onu geri döndürmez), `LinkedList.pop()` ise baştan sona yürüyüp sondaki 3'ü koparır.
 
@@ -26,7 +26,7 @@ The difference shows on the way out: the stack gives back 3, the queue removes 2
 
 ## BinarySearchTree
 
-<!-- sahne: agac -->
+<p align="center"><img src="assets/readme/agac.gif" width="840" alt="İkili arama ağacına 2 kök olarak giriyor. 1, 2'den küçük olduğu için sola, 3 büyük olduğu için sağa iniyor. Sonra contains(3) kökten sağa giderek 3'ü buluyor ve True yanıyor."></p>
 
 Ağaç yalnızca geliş sırasına değil, büyüklüğe de bakar: ilk gelen 2 kök olur, küçük olan sola, büyük olan sağa iner. Bir sayıyı ararken de aynı yolu izler.
 
