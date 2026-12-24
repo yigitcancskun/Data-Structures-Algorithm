@@ -28,7 +28,7 @@ The difference shows on the way out: the stack gives back 3, the queue removes 2
 
 <!-- sahne: agac -->
 
-Ağaç geliş sırasına değil, büyüklüğe de bakar: ilk gelen 2 kök olur, küçük olan sola, büyük olan sağa iner. Bir sayıyı ararken de aynı yolu izler.
+Ağaç yalnızca geliş sırasına değil, büyüklüğe de bakar: ilk gelen 2 kök olur, küçük olan sola, büyük olan sağa iner. Bir sayıyı ararken de aynı yolu izler.
 
 The tree also compares values: smaller goes left, larger goes right, and a search follows the same path.
 
